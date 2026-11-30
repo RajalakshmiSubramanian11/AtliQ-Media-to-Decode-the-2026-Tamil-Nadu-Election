@@ -29,7 +29,7 @@ constituency_master.csv             234 constituencies: region, district, reserv
 ```
 
 ## How to Run the Analysis
-Open TN_Election_2026_Analysis.ipynb in ([In Google Colab](https://colab.research.google.com/) → File → Upload notebook).
+Open TN_Election_2026_Analysis.ipynb in [Google Colab](https://colab.research.google.com/ → File → Upload notebook).
 Click the folder icon on the left and upload the three CSV files.
 Choose Runtime → Run all. If every cell finishes without an error, the figures match the data.
 
