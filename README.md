@@ -18,6 +18,12 @@ What changed between the 2021 and 2026 Tamil Nadu Assembly elections, constituen
 ## How They Connect
 When three parties compete seriously, a candidate needs more votes than each single rival, not more than everyone combined. The three findings are consistent with that arithmetic.
 
+# [Video Walkthrough](https://drive.google.com/file/d/1beTzdQ3XjOBFqGBNjKGo-ixsVQfBRYqY/view)
+
+# [Notion](https://phantom-jade-006.notion.site/AtliQ-Media-Decoding-the-2026-Tamil-Nadu-Election-39050abed6b1801da998ef6edb091067?pvs=143)
+
+
+
 ## What is in this repository
 ```
 README.md
